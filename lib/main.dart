@@ -5,14 +5,11 @@ import 'services/fastboot_resolver.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await windowManager.ensureInitialized();
 
-  WindowOptions windowOptions = const WindowOptions(title: '');
-
-  windowManager.waitUntilReadyToShow(windowOptions, () async {
-    await windowManager.show();
-    await windowManager.focus();
-  });
+  final window = WindowManager.instance.getCurrent()!;
+  window.title = '';
+  window.show();
+  window.focus();
 
   try {
     await FastbootResolver.init();
