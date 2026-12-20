@@ -37,6 +37,7 @@ dependencies:
   file_picker: ^13.1.0
   window_manager: ^0.7.2
 
+  material_ui: ^1.14.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
